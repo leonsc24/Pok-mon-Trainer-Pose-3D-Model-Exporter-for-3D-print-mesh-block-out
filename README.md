@@ -1,0 +1,1 @@
+# Pok-mon-Trainer-Pose-3D-Model-Exporter-for-3D-print-mesh-block-out
